@@ -6,21 +6,21 @@
 class Vaquero < Formula
   desc "Local-first ticket tracker with coordination for agents"
   homepage "https://github.com/stazelabs/vaquero"
-  version "0.1.10"
+  version "0.1.11"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.10/vaquero_0.1.10_darwin_amd64.tar.gz"
-      sha256 "46d88c89d8cd999c97976a5c489ad6faba26ba3c582dc0fd3b35b5ab6b46e107"
+      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.11/vaquero_0.1.11_darwin_amd64.tar.gz"
+      sha256 "e8a5d4f69a580a70894157673b791b3a768e549886296cf982bcb740de70d164"
 
       define_method(:install) do
         bin.install "vaquero"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.10/vaquero_0.1.10_darwin_arm64.tar.gz"
-      sha256 "a99f8d963fe63e3a52bc10ebecb58ddab8e645668edba6949af5b4f869a6f024"
+      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.11/vaquero_0.1.11_darwin_arm64.tar.gz"
+      sha256 "4f3b978421444321edb39d834b51246a60b2b0342e129cee73b09ba02ee4a20c"
 
       define_method(:install) do
         bin.install "vaquero"
@@ -30,15 +30,15 @@ class Vaquero < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.10/vaquero_0.1.10_linux_amd64.tar.gz"
-      sha256 "15931f1e66aab7f930b7fc91e4aa7bccd10aedf638fbe123845a61da7633bc32"
+      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.11/vaquero_0.1.11_linux_amd64.tar.gz"
+      sha256 "e4744d7f741f79dfb39e4b7909f2c1f20c9b0359dfab151361e97e472341ae30"
       define_method(:install) do
         bin.install "vaquero"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.10/vaquero_0.1.10_linux_arm64.tar.gz"
-      sha256 "2dd944237758b4b1ce809cef7bc8b74c803fd0d3abcd1842be1cf3d5497f0482"
+      url "https://github.com/stazelabs/vaquero/releases/download/v0.1.11/vaquero_0.1.11_linux_arm64.tar.gz"
+      sha256 "b452b7b7595dc1aab69f05145af058d4431abb611b51dfda2a97dbf49f91b9d8"
       define_method(:install) do
         bin.install "vaquero"
       end
